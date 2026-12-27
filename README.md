@@ -1,5 +1,5 @@
 # 👋🏻 Hi, I'm Phyo Thant!
-👨🏻‍💻 Software Engineer focused on distributed backend, distributed systems, and machine learning in systems  
+👨🏻‍💻 Software Engineer focused on backend, distributed systems, and machine learning in systems  
 🙋🏻‍♂️ Current: Master of Computer Science at [University of Illinois Urbana-Champaign](https://en.wikipedia.org/wiki/University_of_Illinois_Urbana-Champaign)  
 👨🏻‍🎓 Past: B.S. in Computer Science at [UC San Diego](https://en.wikipedia.org/wiki/University_of_California,_San_Diego), transferred from [Pasadena City College](https://en.wikipedia.org/wiki/Pasadena_City_College)  
 
